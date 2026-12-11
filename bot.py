@@ -20,7 +20,7 @@ TP_MULT = 3.0
 def fetch() -> pd.DataFrame:
     import yfinance as yf
 
-    df = yf.download(SYMBOL, period="60d", interval="1h",
+    df = yf.download(SYMBOL, period="700d", interval="1h",
                      progress=False, auto_adjust=True)
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = df.columns.get_level_values(0)
